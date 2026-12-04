@@ -1,4 +1,0 @@
-program hello_word;
-begin
-  writeln ("Hello word");
-end. 
